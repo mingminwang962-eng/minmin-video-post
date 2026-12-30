@@ -1,0 +1,6 @@
+interface:
+  display_name: "min-视频进度条"
+  short_description: "让观众从合成画面看清当前章和进度，并保持对主体与操作的关注。"
+  default_prompt: "使用 $min-视频进度条 处理当前任务。"
+policy:
+  allow_implicit_invocation: true

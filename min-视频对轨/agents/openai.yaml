@@ -1,0 +1,4 @@
+interface:
+  display_name: "min-视频对轨"
+  short_description: "把相机视频和外录音逐段对齐，保留原画面，核查接点和缺声"
+  default_prompt: "请用 $min-视频对轨 对齐这批相机视频和外录音，给我未剪的对轨候选和验收记录，缺声或无法确定的单列。"

@@ -1,0 +1,6 @@
+interface:
+  display_name: "min-视频后期"
+  short_description: "按篇衔接口播对轨、基础精简、画面导演与章节条，沿用已选版本。"
+  default_prompt: "使用 $min-视频后期 接手这批口播，逐篇核对已有成果和本轮范围，完成可以继续的部分并交回可查验的结果。"
+policy:
+  allow_implicit_invocation: true

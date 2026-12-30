@@ -1,0 +1,4 @@
+interface:
+  display_name: "min-视频精简"
+  short_description: "口播清废、批查气口，按需试听删句的得失，保留原话原序和源帧"
+  default_prompt: "请用 $min-视频精简 处理这篇口播，按原速清理录制废段，保护原话，复听所有新接点后给我看候选。"

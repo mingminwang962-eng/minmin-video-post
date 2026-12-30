@@ -1,0 +1,4 @@
+interface:
+  display_name: "min-视频导演"
+  short_description: "为已录口播选择真人、实物或图解，可关闭快闪或单独试做一段"
+  default_prompt: "用 $min-视频导演 导演这篇口播。保留原声原序，按本篇决定如何开场和哪些地方值得切画面。"

@@ -1,0 +1,63 @@
+{
+  "min-视频后期": [
+    "SKILL.md",
+    "agents/openai.yaml",
+    "references/专项交接与读回.md",
+    "references/典型翻车反例库.md",
+    "references/理论底座与流程机制说明.md",
+    "scripts/find_specialists.py",
+    "references/授权范围.md"
+  ],
+  "min-视频对轨": [
+    "SKILL.md",
+    "agents/openai.yaml",
+    "references/典型翻车反例库.md",
+    "references/理论底座与流程机制说明.md",
+    "scripts/align.py",
+    "scripts/media.py",
+    "scripts/sync.py",
+    "references/授权范围.md"
+  ],
+  "min-视频精简": [
+    "SKILL.md",
+    "agents/openai.yaml",
+    "references/media.md",
+    "references/取舍.md",
+    "references/典型翻车反例库.md",
+    "references/理论底座与流程机制说明.md",
+    "scripts/audition.py",
+    "scripts/basic.py",
+    "scripts/residual.py",
+    "scripts/rhythm.py",
+    "references/授权范围.md"
+  ],
+  "min-视频导演": [
+    "SKILL.md",
+    "agents/openai.yaml",
+    "references/directing.md",
+    "references/ip-scenes.md",
+    "references/production.md",
+    "references/palette-review.md",
+    "references/典型翻车反例库.md",
+    "references/理论底座与流程机制说明.md",
+    "scripts/check_opening.py",
+    "scripts/fit_shot.py",
+    "scripts/ip_scenes.py",
+    "scripts/palette_review.py",
+    "scripts/render.py",
+    "scripts/shot_review.py",
+    "scripts/trial.py",
+    "references/授权范围.md"
+  ],
+  "min-视频进度条": [
+    "SKILL.md",
+    "agents/openai.yaml",
+    "references/章节条配色与动态对比.md",
+    "references/典型翻车反例库.md",
+    "references/理论底座与流程机制说明.md",
+    "scripts/chapters.cjs",
+    "scripts/draw.cjs",
+    "scripts/preview.html",
+    "references/授权范围.md"
+  ]
+}

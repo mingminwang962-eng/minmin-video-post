@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>敏敏 · 视频后期工具箱 | Growth in Public</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header>
+<a id="logo" href="https://me.minmin11538.cn/" aria-label="敏敏主页"><img src="brand/growth-in-public-logo.webp" width="112" height="56" alt="Growth in Public"></a>
+<nav aria-label="敏敏的工具">
+<a href="#choose" aria-current="page">视频后期</a>
+<a href="https://tools.minmin11538.cn/matrix/">图文工作台</a>
+<a href="https://tools.minmin11538.cn/encapsulation/">信息封装</a>
+<a href="https://tools.minmin11538.cn/opening/">开头</a>
+<a href="https://tools.minmin11538.cn/notehelper/">收藏创作助手</a>
+<a href="https://tools.minmin11538.cn/covers/">封面工作室</a>
+<a href="https://tools.minmin11538.cn/stickers/">表情包</a>
+<a href="https://tools.minmin11538.cn/ip/">个人形象</a></nav>
+<a id="back" href="https://me.minmin11538.cn/#toolbox">← 敏敏主页</a>
+</header>
+<main>
+<section class="hero"><div><span class="label">敏敏　/　口播创作工具</span>
+<h1>视频后期工具箱</h1>
+<p>从相机原片和一份外录开始。先把声音对准，剪掉录坏的部分。等你选好剪法，再一起看哪里需要画面，章节怎么走。</p>
+<a class="go" href="#choose">选整套或单项 ↓</a></div>
+<button class="art" aria-label="放大说明图"><img src="images/video-post.webp" alt="敏敏与红黄双星把视频画面和外录声对齐" width="1536" height="1024"></button></section>
+<div class="notice"><b>第一次用？</b>　选整套，让助手从已有进度接着做。也可以只装一项。　<a href="https://github.com/mingminwang962-eng/minmin-video-post" target="_blank" rel="noopener">查看源码 ↗</a></div>
+<section id="choose">
+<h2>这次想做哪一步？</h2>
+<div id="choices" role="group" aria-label="选择安装范围"></div>
+<div class="offer"><div><h3 id="headline"></h3><p id="description"></p>
+<div id="actions"><button class="primary" id="copy"></button><a id="download" download></a></div>
+<p class="feedback" id="feedback" role="status"></p>
+<textarea hidden readonly aria-label="手动复制当前口令" id="fallback"></textarea></div>
+<div class="try"><b>装好后，试着说</b><p id="example"></p><small id="success"></small></div></div>
+<details><summary>依赖、安装说明和文件校验</summary>
+<p id="requirements"></p><p id="checksum"></p>
+<div class="links"><a id="manual">安装说明</a><a id="manifest">版本清单</a><a id="sums">校验文件</a><a href="RIGHTS.md">分项许可</a></div>
+<pre id="draft"></pre></details>
+</section>
+<section id="how"><h2>第一次安装</h2>
+<ol><li><strong>选对范围</strong>整套包含总控和四个专项。只用其中一个，可以单独装。</li>
+<li><strong>交给你的 AI 助手</strong>打开能操作本地文件的助手，粘贴口令并发送。助手会先检查来源、依赖和旧版。</li>
+<li><strong>用一次再确认</strong>按提示刷新对话，发送上面的第一句。已有同名改动时先停下，更新前确认并保留备份。</li></ol></section>
+<footer><div>敏敏 · Growth in Public<br><small>有问题可以联系我</small></div>
+<button class="secondary" id="contact">微信 min11538</button><button class="art qr" aria-label="放大联系二维码"><img src="contact/wechat-min11538.jpg" alt="敏敏联系二维码" width="64" height="62"></button>
+<small id="contactMsg" role="status"></small></footer></main>
+<dialog aria-labelledby="modalTitle"><button class="close" aria-label="关闭">×</button><div id="zoom" hidden><img alt=""></div><div id="message" hidden>
+<h2 id="modalTitle"></h2><p>打开可以操作本地文件的 AI 助手，粘贴并发送完整口令。按提示刷新技能，用推荐的第一句验证结果。</p>
+<div class="person"><img src="contact/wechat-min11538.jpg" alt="联系二维码" width="80">微信 min11538</div></div></dialog>
+<script src="offers.js"></script><script src="page.js"></script>
+</body></html>
